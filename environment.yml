@@ -5,3 +5,6 @@ dependencies:
   # some missing packages in pangeo-notebook
   - pyobis
   - cmocean
+  - pip
+  - pip:
+      - git+https://github.com/PACEHackWeek/paceship
